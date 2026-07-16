@@ -1,0 +1,2 @@
+# danielpereirapromocaodeshowsbandaseeventos
+Site publicado via Lovable — danielpereirapromocaodeshowsbandaseeventos
